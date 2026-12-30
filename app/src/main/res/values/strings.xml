@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">輕課表</string>
+    <string name="widget_name">輕課表 · 下一堂課</string>
+    <string name="widget_desc">精簡顯示今日下一堂課、時間與教室</string>
+</resources>

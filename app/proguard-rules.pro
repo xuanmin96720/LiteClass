@@ -1,0 +1,1 @@
+# LiteClass proguard rules
